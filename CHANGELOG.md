@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## [1.0.7](https://github.com/Forsakringskassan/theme-int/compare/v1.0.6...v1.0.7) (2026-12-01)
+
+### Bug Fixes
+
+* **deps:** update [@fkui](https://github.com/fkui) packages to v6.66.1 ([5ff98d0](https://github.com/Forsakringskassan/theme-int/commit/5ff98d0dfc5ad05a7988caf8b0c2785cc3395423))
+
 ## [1.0.6](https://github.com/Forsakringskassan/theme-int/compare/v1.0.5...v1.0.6) (2026-11-26)
 
 ### Bug Fixes
