@@ -1,4 +1,10 @@
+@use "@fkui/theme-default/src/fkui-css-variables-deprecated" as fkuiDeprecated with (
+    $global: false
+);
+
 @mixin shared() {
+    @include fkuiDeprecated.deprecated-variables;
+
     --f-font-size-default-rem: 14px;
     --f-font-size-default-large-up-rem: 14px;
 }
