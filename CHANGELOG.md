@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## [1.0.9](https://github.com/Forsakringskassan/theme-int/compare/v1.0.8...v1.0.9) (2026-12-02)
+
+### Bug Fixes
+
+* import deprecated variables ([d409ec9](https://github.com/Forsakringskassan/theme-int/commit/d409ec9447196c8ff785e2363e2e41c2f4e55dbc))
+
 ## [1.0.8](https://github.com/Forsakringskassan/theme-int/compare/v1.0.7...v1.0.8) (2026-12-02)
 
 ### Bug Fixes
