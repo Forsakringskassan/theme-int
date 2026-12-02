@@ -47,5 +47,4 @@ jobs:
               run: npm ci
             - name: npm-pkg-lint
               uses: ext/npm-pkg-lint@ad63685df0711a75bccfa89671d9a513add6245c # v5.5.0
-              with:
-                  allow-dependencies: "@fkui/design"
+
