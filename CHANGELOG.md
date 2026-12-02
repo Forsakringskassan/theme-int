@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## [1.0.8](https://github.com/Forsakringskassan/theme-int/compare/v1.0.7...v1.0.8) (2026-12-02)
+
+### Bug Fixes
+
+* remove @fkui/design peer ([79bda3b](https://github.com/Forsakringskassan/theme-int/commit/79bda3b9af1a329839ba49b2db3e406409bf8555))
+
 ## [1.0.7](https://github.com/Forsakringskassan/theme-int/compare/v1.0.6...v1.0.7) (2026-12-01)
 
 ### Bug Fixes
