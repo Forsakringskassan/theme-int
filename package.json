@@ -72,14 +72,6 @@
     "npm-pkg-lint": "5.5.0",
     "sass": "1.108.2"
   },
-  "peerDependencies": {
-    "@fkui/design": "*"
-  },
-  "peerDependenciesMeta": {
-    "@fkui/design": {
-      "optional": true
-    }
-  },
   "engines": {
     "node": "^22.16 || >= 24",
     "npm": ">=11.0.0"
