@@ -1,9 +1,7 @@
 @use "version" as *;
 @use "shared/custom-variables" as customVariables;
 
-@use "@fkui/theme-default/src/default" as fkuiTheme with (
-    $global: false
-);
+@use "@fkui/theme-default/src/default" as fkuiTheme;
 
 :root {
     @include fkuiTheme.auto;
