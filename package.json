@@ -60,10 +60,10 @@
     ]
   },
   "dependencies": {
-    "@fkui/theme-default": "7.0.0"
+    "@fkui/theme-default": "7.0.1"
   },
   "devDependencies": {
-    "@fkui/theme-builder": "7.0.0",
+    "@fkui/theme-builder": "7.0.1",
     "@forsakringskassan/commitlint-config": "4.2.8",
     "@forsakringskassan/eslint-config": "15.14.9",
     "@forsakringskassan/eslint-config-typescript": "15.14.0",
