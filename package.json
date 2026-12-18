@@ -65,8 +65,8 @@
   "devDependencies": {
     "@fkui/theme-builder": "7.1.0",
     "@forsakringskassan/commitlint-config": "4.2.8",
-    "@forsakringskassan/eslint-config": "15.14.13",
-    "@forsakringskassan/eslint-config-typescript": "15.14.0",
+    "@forsakringskassan/eslint-config": "15.15.1",
+    "@forsakringskassan/eslint-config-typescript": "15.15.0",
     "@forsakringskassan/prettier-config": "3.7.17",
     "@forsakringskassan/stylelint-config": "3.6.1",
     "npm-pkg-lint": "5.6.9",
